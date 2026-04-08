@@ -91,7 +91,7 @@
     "ignite-push-notification": "0.0.2",
     "ignite-vector-icons": "1.0.0",
     "ignite-video": "^0.0.2",
-    "mockery": "^2.0.0",
+    "mockery": "^2.1.0",
     "nyc": "11.0.2",
     "react-addons-test-utils": "16.0.0-alpha.3",
     "react-dom": "16.0.0-alpha.12",
